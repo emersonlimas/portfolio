@@ -1,0 +1,19 @@
+# Dependências e saídas geradas
+node_modules/
+dist/
+.astro/
+
+# Ambiente e cobertura local
+.env
+.env.*
+!.env.example
+coverage/
+
+# Artefatos de validação não versionados
+artifacts/
+
+# Instruções locais de agentes
+AGENTS.md
+.agents/
+.codex/
+docs/

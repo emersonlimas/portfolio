@@ -1,0 +1,17 @@
+@import './tokens.css';
+
+* { box-sizing: border-box; }
+html { background: var(--bg); scroll-behavior: smooth; }
+body { min-width: 20rem; margin: 0; background: var(--bg); color: var(--text); font-family: var(--font-sans); line-height: 1.55; }
+a { color: inherit; }
+button { font: inherit; }
+a:focus-visible, button:focus-visible { outline: .1875rem solid var(--focus); outline-offset: .25rem; }
+.skip-link { position: fixed; z-index: 20; top: .75rem; left: .75rem; padding: .75rem 1rem; background: var(--ivory); color: var(--charcoal); transform: translateY(-200%); }
+.skip-link:focus { transform: translateY(0); }
+.container { width: min(100% - 2.5rem, var(--content-max)); margin-inline: auto; }
+section { scroll-margin-top: 5.5rem; }
+::selection { background: var(--rose); color: var(--charcoal); }
+
+@media (min-width: 48rem) { .container { width: min(100% - 4rem, var(--content-max)); } }
+@media (min-width: 75rem) { .container { width: min(100% - 8rem, var(--content-max)); } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; } }
